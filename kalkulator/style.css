@@ -1,0 +1,68 @@
+
+body { /* styl dla całej strony */
+    background: #f4f4f4; /* kolor tła strony */
+    font-family: Arial, sans-serif; /* czcionka domyślna */
+}
+
+.app { /* główny kontener aplikacji (flex) */
+    display: flex; /* używa flexbox do układu */
+    justify-content: center; /* wyrównuje zawartość na środku poziomo */
+    gap: 40px; /* odstęp między kolumnami (kalkulator i wykres) */
+    margin-top: 10vh; /* odstęp od góry okna przeglądarki */
+}
+
+/* KALKULATOR */
+.container { /* kontener wizualny kalkulatora */
+    width: 300px; /* szerokość kontenera */
+    box-shadow: 0px 0px 43px 17px rgba(153,153,153,1); /* cień wokół kontenera */
+    background: white; /* tło kontenera */
+}
+
+#display { /* pole wyświetlacza kalkulatora */
+    text-align: right; /* wyrównanie tekstu do prawej */
+    height: 70px; /* wysokość wyświetlacza */
+    line-height: 70px; /* wyrównanie pionowe tekstu */
+    padding: 16px 8px; /* odstępy wewnętrzne (góra/dół i lewo/prawo) */
+    font-size: 25px; /* rozmiar czcionki wyświetlacza */
+    border-bottom: 1px solid #999; /* dolna ramka (oddzielenie od przycisków) */
+    background-color: #f0f0f0; /* kolor tła wyświetlacza */
+    border: 1px solid #999; /* obramowanie wyświetlacza */
+    border-radius: 5px; /* zaokrąglenie rogów wyświetlacza */
+    min-height: 70px; /* minimalna wysokość (zapewnia odpowiedni rozmiar) */
+    box-sizing: border-box; /* wlicza padding i border w szerokość/wysokość */
+}
+
+.buttons { /* siatka przycisków kalkulatora */
+    display: grid; /* używa grid do układu przycisków */
+    grid-template-columns: repeat(4, 1fr); /* 4 kolumny o równej szerokości */
+}
+
+.button { /* styl pojedynczego przycisku */
+    border: 1px solid #999; /* ramka przycisku */
+    line-height: 80px; /* wysokość wiersza (ustawia wysokość przycisku) */
+    text-align: center; /* wyrównanie tekstu w środku */
+    font-size: 25px; /* rozmiar czcionki przycisku */
+    cursor: pointer; /* zmienia kursor na wskazujący */
+}
+
+.button:hover { /* efekt po najechaniu myszką */
+    background-color: #323330; /* tło przycisku po hover */
+    color: white; /* kolor tekstu po hover */
+    transition: 0.3s; /* animacja przejścia stylów */
+}
+
+#equal { /* specjalny styl dla przycisku "=" */
+    background-color: rgb(85, 85, 255); /* niebieskie tło */
+    color: white; /* biały tekst */
+}
+
+/* WYKRES */
+.graph-box { /* kontener dla sekcji wykresu */
+    background: white; /* tło kontenera wykresu */
+    padding: 20px; /* odstęp wewnętrzny wokół zawartości */
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.2); /* cień dla podniesienia wizualnego */
+}
+
+canvas { /* styl dla elementów canvas (sinus + potencjalne inne) */
+    border: 1px solid #999; /* ramka wokół canvas */
+}
